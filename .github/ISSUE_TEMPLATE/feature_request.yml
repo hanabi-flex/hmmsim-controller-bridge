@@ -1,0 +1,57 @@
+name: ⭐ Feature request
+description: 컨트롤러 브리지의 새 기능이나 개선을 제안합니다.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Hmmsim Metro 컨트롤러 브리지 기능 제안
+
+        새 기능을 제안하기 전에 확인해 주세요.
+
+        - [기존 이슈](https://github.com/hanabi-flex/hmmsim-controller-bridge/issues?q=is%3Aissue)에서 같은 제안이 있는지 먼저 찾아 주세요.
+        - **범위**: 컨트롤러 입력, 캘리브레이션, 차량별 노치 변환, 버튼 매핑, 시리얼 통신, UI 및 안정성 개선 등을 제안할 수 있습니다.
+        - 새로운 컨트롤러나 시뮬레이터와의 연동을 요청할 때는 모델명과 입력 방식, 공개된 통신 규격 또는 관련 자료를 함께 알려 주세요.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 기능 설명
+      description: |
+        - 추가하거나 개선하고 싶은 동작을 자세히 적어 주세요.
+        - 가능하면 스크린샷, 예시, 참고 자료를 첨부해 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 필요한 이유
+      description: |
+        - 어떤 상황에서 사용하나요?
+        - 현재 동작에서 무엇이 불편하고 어떤 점이 개선되나요?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 관련 장치 및 대상 게임
+      description: 제안과 관련된 컨트롤러, USB 변환기, 차량 또는 시뮬레이터를 적어 주세요.
+      placeholder: "SLPH-00051, JC-PS101USV, 311000호대"
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 추가 정보 및 참고 자료
+
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 확인
+      options:
+        - label: 열린 이슈와 닫힌 이슈를 모두 확인했으며 중복 제안이 아닙니다.
+          required: true
+        - label: 제목을 알맞게 정하고 필수 정보를 모두 적었습니다.
+          required: true

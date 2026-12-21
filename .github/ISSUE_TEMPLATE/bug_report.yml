@@ -1,0 +1,116 @@
+name: 🐞 Bug report
+description: Hmmsim Metro 컨트롤러 브리지의 버그나 연동 문제를 알립니다.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Hmmsim Metro 컨트롤러 브리지 버그 신고
+
+        새 버그를 신고하기 전에 확인해 주세요.
+
+        - [기존 이슈](https://github.com/hanabi-flex/hmmsim-controller-bridge/issues?q=is%3Aissue)에서 같은 문제가 신고되었는지 확인해 주세요.
+        - [사용 설명서](https://github.com/hanabi-flex/hmmsim-controller-bridge/blob/main/docs/USER.md) 및 [알려진 제한](https://github.com/hanabi-flex/hmmsim-controller-bridge/blob/main/docs/LIMITATIONS.md)을 확인해 주세요.
+        - 브리지를 연결하지 않아도 발생하는 Hmmsim Metro 자체의 문제는 게임 개발사에 문의해 주세요.
+
+  - type: input
+    id: bridge-version
+    attributes:
+      label: 프로그램 버전
+      description: 사용 중인 브리지 릴리즈 버전을 적어 주세요.
+      placeholder: "v0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows 및 .NET Framework 버전
+      description: Windows 버전과 .NET Framework 버전을 적어 주세요. .NET 버전을 모르면 생략해도 됩니다.
+      placeholder: "Windows 10 22H2 x64, .NET Framework 4.8.1"
+    validations:
+      required: true
+
+  - type: input
+    id: controller
+    attributes:
+      label: 컨트롤러 및 USB 변환기
+      description: 컨트롤러의 모델명, USB 변환기의 모델명 및 확인 가능한 VID/PID를 적어 주세요.
+      placeholder: "TAITO SLPH-00051 + ELECOM JC-PS101USV, VID_0925&PID_8888"
+    validations:
+      required: true
+
+  - type: input
+    id: game-version
+    attributes:
+      label: Hmmsim Metro 버전 및 차량
+      description: 게임 연동 문제라면 게임 버전, 차량 종류 및 차량 번호를 적어 주세요.
+      placeholder: "Steam 빌드 24233388, 311000호대(311070)"
+
+  - type: input
+    id: serial
+    attributes:
+      label: 가상 COM 포트 구성
+      description: 가상 COM 프로그램과 버전, 브리지 및 게임에 설정한 포트를 적어 주세요.
+      placeholder: "SerialLoom 0.5.2, 브리지 COM10 / 게임 COM11"
+
+  - type: textarea
+    id: profile
+    attributes:
+      label: 차량 프로필 및 입력 설정
+      description: 사용하는 차량 프로필, 관련 노치 및 버튼 매핑, 통신 주기와 안정화 시간을 적어 주세요.
+      placeholder: |
+        투핸들 소수점, P2=1.8, B8=8
+        A=전조등(토글)
+        통신 주기 100ms, 안정화 시간 50ms
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 버그 설명
+      description: |
+        - 문제의 발생 상황과 실제 결과를 자세히 적어 주세요.
+        - 예상했던 동작을 적어 주세요.
+        - 가능하면 문제를 보여 주는 스크린샷이나 영상을 첨부해 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 단계
+      description: 문제를 재현할 수 있는 핸들 위치, 조작 순서, 게임의 상태 등을 적어 주세요.
+      placeholder: |
+        1. P0/B0에서 프로그램을 연결합니다.
+        2. 역행을 P2로 옮깁니다.
+        3. 게임 HUD와 프로그램 표시값을 확인합니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 오류 로그 및 입력 기록
+      description: |
+        프로그램의 디버그 탭 또는 %LOCALAPPDATA%\MetroBridge\events.log에서 문제 발생 전후의 관련 로그를 복사해 주세요.
+        가능하면 원시 HID 보고서, 판별된 핸들 위치, 시리얼 송신 프레임을 포함해 주세요.
+        파일 경로의 계정명, 장치 인스턴스 식별자, 그 밖의 개인 정보는 가려 주세요.
+      render: text
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 추가 정보
+
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 확인
+      options:
+        - label: 열린 이슈와 닫힌 이슈를 모두 확인했으며 중복 신고가 아닙니다.
+          required: true
+        - label: 알려진 제한 사항을 확인했습니다.
+          required: true
+        - label: 제목을 알맞게 정하고 필수 정보를 모두 적었습니다.
+          required: true
