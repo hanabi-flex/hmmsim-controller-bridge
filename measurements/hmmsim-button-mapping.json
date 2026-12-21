@@ -1,0 +1,37 @@
+[
+  {
+    "button": "A",
+    "function": "HLpS",
+    "mode": "Toggle",
+    "active": "On",
+    "inactive": "Off"
+  },
+  {
+    "button": "B",
+    "function": "Klaxon",
+    "mode": "Hold",
+    "active": "On",
+    "inactive": "Off"
+  },
+  {
+    "button": "C",
+    "function": "TLS",
+    "mode": "Toggle",
+    "active": "On",
+    "inactive": "Off"
+  },
+  {
+    "button": "SELECT",
+    "function": "ADS",
+    "mode": "Toggle",
+    "active": "AC",
+    "inactive": "DC"
+  },
+  {
+    "button": "START",
+    "function": "ELBCOS",
+    "mode": "Toggle",
+    "active": "Normal",
+    "inactive": "Cut"
+  }
+]

@@ -1,0 +1,260 @@
+{
+  "device": "VID_0925&PID_8888",
+  "usagePage": 1,
+  "usage": 4,
+  "reportLength": 8,
+  "sampleCount": 750,
+  "state": "BLOCKED: P0 and P4 are indistinguishable",
+  "captures": [
+    {
+      "capture": "00-neutral",
+      "source": "00-neutral.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "01-P1",
+      "source": "01-P1.txt",
+      "patterns": [
+        {
+          "report": "00-B1-F0-FF-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "02-P2",
+      "source": "02-P2.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F0-FF-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "03-P3",
+      "source": "03-P3.txt",
+      "patterns": [
+        {
+          "report": "00-B1-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "04-P4",
+      "source": "04-P4.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "05-P5",
+      "source": "05-P5.txt",
+      "patterns": [
+        {
+          "report": "00-B1-F0-7F-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "06-P0-repeat",
+      "source": "06-P0-repeat.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "07-B1",
+      "source": "07-B1.txt",
+      "patterns": [
+        {
+          "report": "00-E0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "08-B2",
+      "source": "08-B2.txt",
+      "patterns": [
+        {
+          "report": "00-A0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "09-B3",
+      "source": "09-B3.txt",
+      "patterns": [
+        {
+          "report": "00-70-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "10-B4",
+      "source": "10-B4.txt",
+      "patterns": [
+        {
+          "report": "00-30-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "11-B5",
+      "source": "11-B5.txt",
+      "patterns": [
+        {
+          "report": "00-60-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "12-B6",
+      "source": "12-B6.txt",
+      "patterns": [
+        {
+          "report": "00-20-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "13-B7",
+      "source": "13-B7.txt",
+      "patterns": [
+        {
+          "report": "00-D0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "14-B8",
+      "source": "14-B8.txt",
+      "patterns": [
+        {
+          "report": "00-90-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "15-B8-EB-gap",
+      "source": "15-B8-EB-gap.txt",
+      "patterns": [
+        {
+          "report": "00-50-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "16-EB",
+      "source": "16-EB.txt",
+      "patterns": [
+        {
+          "report": "00-00-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "17-A",
+      "source": "17-A.txt",
+      "patterns": [
+        {
+          "report": "00-B8-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "18-B",
+      "source": "18-B.txt",
+      "patterns": [
+        {
+          "report": "00-B4-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "19-C",
+      "source": "19-C.txt",
+      "patterns": [
+        {
+          "report": "00-B2-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "20-SELECT",
+      "source": "20-SELECT.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F2-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "21-START",
+      "source": "21-START.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F1-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "22-P4-repeat",
+      "source": "22-P4-repeat.txt",
+      "patterns": [
+        {
+          "report": "00-B0-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "23-P4-B8-A",
+      "source": "23-P4-B8-A.txt",
+      "patterns": [
+        {
+          "report": "00-98-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "capture": "24-P0-B8-A",
+      "source": "24-P0-B8-A.txt",
+      "patterns": [
+        {
+          "report": "00-98-F0-00-00-7F-7F-41",
+          "count": 30
+        }
+      ]
+    }
+  ]
+}

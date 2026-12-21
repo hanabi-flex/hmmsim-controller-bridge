@@ -1,0 +1,191 @@
+{
+  "device": "VID_0925&PID_8888",
+  "reportLength": 8,
+  "conditions": "P0; buttons released",
+  "brakeField": "byte[1] high nibble, zero-based offset 1",
+  "orderedPositions": [
+    {
+      "order": 0,
+      "label": "B0",
+      "codeHex": "B0",
+      "brakeNibble": 11,
+      "report": "00-B0-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 1,
+      "label": "B1",
+      "codeHex": "E0",
+      "brakeNibble": 14,
+      "report": "00-E0-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 2,
+      "label": "B2",
+      "codeHex": "A0",
+      "brakeNibble": 10,
+      "report": "00-A0-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 3,
+      "label": "B3",
+      "codeHex": "70",
+      "brakeNibble": 7,
+      "report": "00-70-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 4,
+      "label": "B4",
+      "codeHex": "30",
+      "brakeNibble": 3,
+      "report": "00-30-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 5,
+      "label": "B5",
+      "codeHex": "60",
+      "brakeNibble": 6,
+      "report": "00-60-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 6,
+      "label": "B6",
+      "codeHex": "20",
+      "brakeNibble": 2,
+      "report": "00-20-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 7,
+      "label": "B7",
+      "codeHex": "D0",
+      "brakeNibble": 13,
+      "report": "00-D0-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 8,
+      "label": "B8",
+      "codeHex": "90",
+      "brakeNibble": 9,
+      "report": "00-90-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    },
+    {
+      "order": 9,
+      "label": "B8-EB intermediate 1",
+      "codeHex": "C0",
+      "brakeNibble": 12,
+      "report": "00-C0-F0-00-00-7F-7F-41",
+      "type": "unnotched position"
+    },
+    {
+      "order": 10,
+      "label": "B8-EB intermediate 2",
+      "codeHex": "80",
+      "brakeNibble": 8,
+      "report": "00-80-F0-00-00-7F-7F-41",
+      "type": "unnotched position"
+    },
+    {
+      "order": 11,
+      "label": "B8-EB intermediate 3",
+      "codeHex": "50",
+      "brakeNibble": 5,
+      "report": "00-50-F0-00-00-7F-7F-41",
+      "type": "unnotched position"
+    },
+    {
+      "order": 12,
+      "label": "B8-EB intermediate 4",
+      "codeHex": "10",
+      "brakeNibble": 1,
+      "report": "00-10-F0-00-00-7F-7F-41",
+      "type": "unnotched position"
+    },
+    {
+      "order": 13,
+      "label": "B8-EB intermediate 5",
+      "codeHex": "40",
+      "brakeNibble": 4,
+      "report": "00-40-F0-00-00-7F-7F-41",
+      "type": "unnotched position"
+    },
+    {
+      "order": 14,
+      "label": "EB",
+      "codeHex": "00",
+      "brakeNibble": 0,
+      "report": "00-00-F0-00-00-7F-7F-41",
+      "type": "regular detent"
+    }
+  ],
+  "sharedTransition": {
+    "codeHex": "F0",
+    "brakeNibble": 15,
+    "report": "00-F0-F0-00-00-7F-7F-41",
+    "classification": "repeated across position transitions and sometimes while held",
+    "uniquePosition": false
+  },
+  "captures": [
+    {
+      "direction": "B0-to-EB",
+      "source": "brake-sweep-B0-to-EB.txt",
+      "samples": 12000,
+      "first": "00-B0-F0-00-00-7F-7F-41",
+      "last": "00-00-F0-00-00-7F-7F-41",
+      "codes": [
+        "00",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70",
+        "80",
+        "90",
+        "A0",
+        "B0",
+        "C0",
+        "D0",
+        "E0",
+        "F0"
+      ],
+      "runs": 53
+    },
+    {
+      "direction": "EB-to-B0",
+      "source": "brake-sweep-EB-to-B0.txt",
+      "samples": 8000,
+      "first": "00-00-F0-00-00-7F-7F-41",
+      "last": "00-B0-F0-00-00-7F-7F-41",
+      "codes": [
+        "00",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70",
+        "80",
+        "90",
+        "A0",
+        "B0",
+        "C0",
+        "D0",
+        "E0",
+        "F0"
+      ],
+      "runs": 52
+    }
+  ],
+  "outputMapping": "Not assigned; reference for future continuous/direct brake or simulator-specific profiles",
+  "transitionRunsFile": "brake-extended-transitions.csv"
+}

@@ -1,0 +1,25 @@
+PASS calibration all pairs
+PASS POV pattern and combinations
+PASS duplicate calibration
+PASS overlap calibration
+PASS unknown pattern
+PASS integer and fractional
+PASS one handle priority
+PASS invalid notch
+PASS filter transients
+PASS button hold toggle pulse
+PASS protocol culture and syntax
+PASS settings round trip
+PASS virtual input and receiver scenario
+PASS logical reconnect and output failure
+PASS HID all measured masks
+PASS HID ambiguous startup and deliberate synchronization
+PASS HID PSFake-like forward and reverse
+PASS HID unresolved skipped position blocks frame
+PASS HID rapid P2 gap uses prior movement direction
+PASS HID one-report bounce and rapid observed transitions
+PASS HID transitional report does not extend output dwell
+PASS HID brake intermediate and EB hold
+PASS HID reconnect requires new synchronization
+PASS=23 FAIL=0
+GUI_SMOKE_EXIT=0

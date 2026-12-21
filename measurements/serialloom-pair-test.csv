@@ -1,0 +1,6 @@
+"sent","received","result"
+"PowerNotch=0,BrakeNotch=0;","PowerNotch=0,BrakeNotch=0;","PASS"
+"PowerNotch=1.8,BrakeNotch=0;","PowerNotch=1.8,BrakeNotch=0;","PASS"
+"PowerNotch=2.5,BrakeNotch=3;","PowerNotch=2.5,BrakeNotch=3;","PASS"
+"PowerNotch=3.3,BrakeNotch=8;","PowerNotch=3.3,BrakeNotch=8;","PASS"
+"PowerNotch=0,BrakeNotch=9;","PowerNotch=0,BrakeNotch=9;","PASS"

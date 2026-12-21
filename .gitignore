@@ -1,0 +1,14 @@
+# Build outputs
+/dist/
+*.pdb
+*.user
+*.suo
+.vs/
+bin/
+obj/
+
+# Local settings and private files
+settings.json
+events.log
+events.previous.log
+*.tmp

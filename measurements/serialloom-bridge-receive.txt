@@ -1,0 +1,10 @@
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
+PowerNotch=0,BrakeNotch=0;
