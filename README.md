@@ -1,6 +1,6 @@
 # Hmmsim Metro 컨트롤러 브리지
 
-TAITO SLPH-00051 + ELECOM JC-PS101USV의 입력을 Hmmsim Metro Arduino 인터페이스로 전달하는 Windows x64 프로그램.
+TAITO SLPH-00051 + ELECOM JC-PS101USV용 Windows x64 컨트롤러 브리지. Hmmsim Metro의 Arduino 인터페이스와 JR EAST Train Simulator 211계 연동을 지원한다.
 
 ## 다운로드
 
@@ -20,7 +20,7 @@ TAITO SLPH-00051 + ELECOM JC-PS101USV의 입력을 Hmmsim Metro Arduino 인터�
 
 ## JRETS 211계 (실험 모드)
 
-JRETS용 투핸들 출력 모듈은 `dist/jrets/Jrets211Bridge.exe`에서 별도로 실행한다. `dist/jrets/Jrets211Settings.cmd`에서 A/B/C/SELECT/START 버튼에 경적, 보안장치 조작, 정속/억속 기능을 지정하고 저장할 수 있다. .NET 10 SDK로 `.\build-jrets.ps1`을 실행해 빌드할 수 있다. 설정 방법, 노치 대응 및 검증 범위는 [JRETS 211계 실험 모드](docs/JRETS-211.md)를 참조한다.
+배포 ZIP에서 `jrets/Jrets211Bridge.exe`를 실행한다. `jrets/Jrets211Settings.cmd`에서 A/B/C/SELECT/START 버튼을 설정할 수 있다. .NET 10 Desktop Runtime과 USB/IP 호스트 드라이버가 필요하다. 소스 작업 폴더에서는 .NET 10 SDK로 `.\build-jrets.ps1`을 실행해 `dist/jrets`에 빌드한다. 실행 절차와 검증 범위는 [JRETS 211계 실험 모드](docs/JRETS-211.md)를 참조한다.
 
 - [아키텍처 및 요구사항](docs/ARCHITECTURE.md)
 - [프로토콜](docs/PROTOCOL.md)

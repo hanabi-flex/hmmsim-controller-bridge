@@ -5,7 +5,7 @@
 기존 SLPH-00051 HID 실측 디코더 및 P0/P4 보정 로직을 공유한다. JRETS에서는 HIDMaestro의 USB/IP 백엔드로 가상 Xbox 360 컨트롤러를 생성하며 게임의 Steam Input API에 등록된 Xbox360 Basic 레이아웃의 운전 명령을 사용한다.
 
 1. .NET 10 Desktop Runtime 및 USB/IP 호스트 드라이버를 준비한다. SerialLoom 설치로 등록된 `usbip2_ude` 드라이버를 사용한 가상 컨트롤러 생성에 성공했다.
-2. `dist/jrets/Jrets211Bridge.exe`를 관리자 권한으로 실행한다. 최초 실행 시 버튼 설정 창이 표시된다. 필요하면 가상 장치가 등록된 상태에서 Steam과 JRETS를 시작한다.
+2. 배포 ZIP에서 `jrets/Jrets211Bridge.exe`를 관리자 권한으로 실행한다. 소스에서 빌드했다면 `dist/jrets/Jrets211Bridge.exe`를 사용한다. 최초 실행 시 버튼 설정 창이 표시된다. 필요하면 가상 장치가 등록된 상태에서 Steam과 JRETS를 시작한다.
 3. JRETS 컨트롤러 설정에서 Steam Input을 켜고 가상 Xbox 컨트롤러에 **Xbox360 Basic** 공식 레이아웃을 적용한다.
 4. 211계 운전 화면에서 역행 P0 및 아래 표에 대응하는 제동 위치로 실제 핸들과 게임을 맞춘다. (예: 물리 P0/B8, 게임 N/B7. 게임 역전기는 정상 운전 시 전진으로 설정한다.)
 5. 운전 화면에서 물리 SELECT+START를 1초 이상 함께 눌러 동기화하고 두 버튼을 떼면 핸들과 버튼 출력이 시작된다. 송신 중 동일한 동작을 하면 동기화가 해제된다.
@@ -16,7 +16,7 @@ Steam에 실물 PS2 Controller와 가상 Xbox 360 Controller가 함께 나타나
 
 ## 버튼 매핑
 
-`dist/jrets/Jrets211Settings.cmd`를 실행하거나 `Jrets211Bridge.exe --configure`로 설정 창을 열면 A, B, C, SELECT, START에 아래 기능을 각각 지정할 수 있다. 버튼의 초기값은 `지정 안 함`이며 설정은 `%LocalAppData%\MetroBridge\jrets-buttons.json`에 저장된다. 실행 중 매핑을 변경한 경우 브리지를 재시작한다.
+`Jrets211Bridge.exe`와 같은 폴더의 `Jrets211Settings.cmd`를 실행하거나 `Jrets211Bridge.exe --configure`로 설정 창을 열면 A, B, C, SELECT, START에 아래 기능을 각각 지정할 수 있다. 버튼의 초기값은 `지정 안 함`이며 설정은 `%LocalAppData%\MetroBridge\jrets-buttons.json`에 저장된다. 실행 중 매핑을 변경한 경우 브리지를 재시작한다.
 
 | 선택 기능 | Xbox360 Basic 운전 입력 | 동작 |
 |---|---|---|
