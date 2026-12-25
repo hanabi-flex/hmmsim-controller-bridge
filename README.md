@@ -18,6 +18,10 @@ TAITO SLPH-00051 + ELECOM JC-PS101USV의 입력을 Hmmsim Metro Arduino 인터�
 
 전체 소스 작업 폴더에서 Windows PowerShell을 열고 `.\build.ps1`을 실행한다. Windows 내장 .NET Framework C# 컴파일러를 사용하며 NuGet 복원이 필요 없다. 브리지, 테스트 도구, HID 원시 진단 도구가 dist에 생성된다. 개발한 PC에서 .NET Framework 4.8.1 및 Windows 10 22H2(빌드 19045)를 확인했다.
 
+## JRETS 211계 (실험 모드)
+
+JRETS용 투핸들 출력 모듈은 `dist/jrets/Jrets211Bridge.exe`에서 별도로 실행한다. `dist/jrets/Jrets211Settings.cmd`에서 A/B/C/SELECT/START 버튼에 경적, 보안장치 조작, 정속/억속 기능을 지정하고 저장할 수 있다. .NET 10 SDK로 `.\build-jrets.ps1`을 실행해 빌드할 수 있다. 설정 방법, 노치 대응 및 검증 범위는 [JRETS 211계 실험 모드](docs/JRETS-211.md)를 참조한다.
+
 - [아키텍처 및 요구사항](docs/ARCHITECTURE.md)
 - [프로토콜](docs/PROTOCOL.md)
 - [가상 COM 및 사용자 설명서](docs/USER.md)

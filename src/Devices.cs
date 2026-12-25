@@ -1,9 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.IO.Ports;
 using System.Runtime.InteropServices;
-using System.Text;
+using System.Threading.Tasks;
 using Microsoft.Win32.SafeHandles;
 
 namespace MetroBridge
@@ -104,17 +103,17 @@ namespace MetroBridge
 			{
 				Open();
 				var report=new byte[8];
-				var result=stream.BeginRead(report,0,report.Length,null,null);
-				using(var wait=result.AsyncWaitHandle)
+				var read=stream.ReadAsync(report,0,report.Length);
+				// Wait on the task without closing a wait handle owned by the I/O completion path.
+				if(Task.WaitAny(new Task[] { read },500)<0)
 				{
-					if(!wait.WaitOne(500))
-					{
-						CancelIoEx(handle,IntPtr.Zero);
-						try { stream.EndRead(result); } catch(IOException) { }
-						throw new IOException("HID 입력 응답 시간 초과");
-					}
-					if(stream.EndRead(result)!=report.Length) throw new IOException("HID 보고서 길이가 일치하지 않습니다.");
+					CancelIoEx(handle,IntPtr.Zero);
+					try { read.GetAwaiter().GetResult(); }
+					catch(IOException) { }
+					catch(OperationCanceledException) { }
+					throw new IOException("HID 입력 응답 시간 초과");
 				}
+				if(read.GetAwaiter().GetResult()!=report.Length) throw new IOException("HID 보고서 길이가 일치하지 않습니다.");
 				return Snapshot.FromHid(report);
 			}
 			catch { Dispose(); throw; }
@@ -124,17 +123,6 @@ namespace MetroBridge
 			if(stream!=null) { stream.Dispose(); stream=null; }
 			if(handle!=null) { handle.Dispose(); handle=null; }
 		}
-	}
-	public class SerialOutput : IOutput
-	{
-		private readonly SerialPort port;
-		public SerialOutput(string name)
-		{
-			port = new SerialPort(name,115200,Parity.None,8,StopBits.One) {Encoding=Encoding.ASCII,WriteTimeout=250,ReadTimeout=250,Handshake=Handshake.None};
-			try { port.Open(); } catch { port.Dispose(); throw; }
-		}
-		public void Write(string message) { port.Write(Protocol.Validate(message)); }
-		public void Dispose() { port.Dispose(); }
 	}
 }
 

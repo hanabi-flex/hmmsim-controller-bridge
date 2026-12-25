@@ -56,6 +56,7 @@ namespace MetroBridge
 		private readonly Dictionary<string,Stable<bool>> stableButtons = new Dictionary<string,Stable<bool>>();
 		private readonly Dictionary<string,ButtonState> buttons = new Dictionary<string,ButtonState>();
 		public string Power, Brake, StableBrake, RawPower;
+		public string StablePower { get { return power.Value; } }
 		public Tuple<decimal,int> Output;
 		public bool Valid;
 		public bool NeedsPowerSync { get {return calibration.HidLeftPriority && RawPower=="P0/P4" && Power==null;} }
